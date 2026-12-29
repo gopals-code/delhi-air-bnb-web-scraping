@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-brand: #ff385c;
+  --color-brand-hover: #e00b41;
+  --color-brand-soft: #fff1f3;
+  --color-ink: #222222;
+  --color-ink-muted: #6a6a6a;
+  --color-ink-subtle: #8c8c8c;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f7f7f7;
+  --color-surface-raised: #fcfcfc;
+  --color-line: #ebebeb;
+  --color-line-strong: #dddddd;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars for split studio panes */
+.studio-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #dddddd;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #b8b8b8;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+/* Syntax tokens for warm-minimal light code viewer */
+.tok-kw { color: #c41a50; font-weight: 500; }
+.tok-str { color: #0b6e4f; }
+.tok-com { color: #8c8c8c; font-style: italic; }
+.tok-num { color: #9a4d00; }
+.tok-fn { color: #1b4b9c; }
+.tok-key { color: #7c2d7c; }
+.tok-punct { color: #5c5c5c; }
+.tok-head { color: #222222; font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

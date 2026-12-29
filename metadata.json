@@ -1,0 +1,6 @@
+{
+  "name": "StayScrape",
+  "description": "Configure and download a GitHub-ready Python Airbnb web scraper repository inspired by the WsCube Tech tutorial, complete with custom CSS selectors, UTF-8 CSV/JSON exports, README, LICENSE, and setup guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
